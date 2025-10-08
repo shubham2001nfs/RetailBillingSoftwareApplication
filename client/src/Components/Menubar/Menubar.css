@@ -1,0 +1,48 @@
+.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #ccc !important;
+}
+
+.nav-link.active {
+    color: #fff !important;
+}
+
+.form-control {
+    border-radius: 20px 0 0 20px;
+}
+
+.btn-outline-light {
+    border-radius: 0 20px 20px 0;
+}
+
+/* Style dropdown items */
+.dropdown-time {
+    display: block;
+    width: 100%;
+    padding: 8px 16px;
+    color: #212529;         /* Default text color */
+    text-decoration: none;  /* Remove underline */
+    background: transparent;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* On hover */
+.dropdown-time:hover {
+    background-color: #f8f9fa;
+    color: #000;
+}
